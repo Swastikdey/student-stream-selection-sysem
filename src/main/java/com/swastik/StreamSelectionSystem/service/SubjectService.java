@@ -1,4 +1,4 @@
 package com.swastik.StreamSelectionSystem.service;
 
-public class Subject {
+public class SubjectService {
 }
